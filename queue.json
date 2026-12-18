@@ -1,0 +1,226 @@
+{
+ "account": "17841411804778487",
+ "timezone": "Europe/Athens",
+ "reels": [
+  {
+   "n": "01",
+   "date": "2026-12-18",
+   "time": "12:23",
+   "title": "Αυτόματο πλάτος στήλης",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/01-autofit-column-width.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/01-autofit-column-width.mp4",
+   "thumb_offset": 11200,
+   "caption": "Βλέπεις ##### αντί για νούμερα; 😩\nΕπίλεξε τις στήλες και πάτα Alt → H → O → I (ένα-ένα, όχι μαζί). Το Excel προσαρμόζει αμέσως το πλάτος κάθε στήλης ✅\n💾 Αποθήκευσέ το για το επόμενο report!\n\nSeeing ##### instead of numbers? Select the columns and press Alt → H → O → I, one after another, and Excel auto-fits every column instantly.\n\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #shortcuts #productivity #officetips #spreadsheet #autofit #λογιστική #excelελληνικά"
+  },
+  {
+   "n": "02",
+   "date": "2026-12-19",
+   "time": "12:23",
+   "title": "Αυτόματο άθροισμα",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/02-autosum.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/02-autosum.mp4",
+   "thumb_offset": 8420,
+   "caption": "Γράφεις ακόμα το άθροισμα με το χέρι;\n\n⌨️ Alt + = → Enter\n✅ Το Excel βρίσκει μόνο του τα ποσά και βγάζει το σύνολο.\n\n📌 Αποθήκευσέ το για το επόμενο report!\n\nEN: Click under your numbers, press Alt + = and Enter: instant total.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #autosum #άθροισμα"
+  },
+  {
+   "n": "03",
+   "date": "2026-12-20",
+   "time": "12:23",
+   "title": "Πάγωμα πρώτης γραμμής",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/03-freeze-top-row.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/03-freeze-top-row.mp4",
+   "thumb_offset": 6900,
+   "caption": "Κάνεις scroll και χάνεις τις επικεφαλίδες;\n\n⌨️ Alt → W → F → R\n✅ Η πρώτη γραμμή μένει σταθερή, όσο κι αν κατεβείς.\n\n📌 Στείλ' το σε έναν συνάδελφο που το χρειάζεται!\n\nEN: Alt → W → F → R freezes the top row, so your headers stay visible while you scroll.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #freezepanes"
+  },
+  {
+   "n": "04",
+   "date": "2026-12-21",
+   "time": "12:23",
+   "title": "Φίλτρα με ένα πάτημα",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/04-filters.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/04-filters.mp4",
+   "thumb_offset": 8200,
+   "caption": "Θες να δεις μόνο έναν πελάτη σε μεγάλη λίστα;\n\n⌨️ Ctrl + Shift + L\n✅ Εμφανίζονται βελάκια φίλτρου σε κάθε επικεφαλίδα.\n💡 Ξαναπάτα τα για να φύγουν.\n\n📌 Αποθήκευσέ το!\n\nEN: Ctrl + Shift + L turns filters on and off for your table.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #filters #φίλτρα"
+  },
+  {
+   "n": "05",
+   "date": "2026-12-22",
+   "time": "12:23",
+   "title": "Περιγράμματα παντού",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/05-all-borders.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/05-all-borders.mp4",
+   "thumb_offset": 8340,
+   "caption": "Τυπώνεις τον πίνακα και δεν φαίνονται γραμμές;\n\n⌨️ Alt → H → B → A\n✅ Κάθε κελί παίρνει περίγραμμα και τυπώνεται καθαρά.\n\n📌 Αποθήκευσέ το για το επόμενο report!\n\nEN: Alt → H → B → A adds borders to every selected cell, so they show up when you print.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #borders #περιγράμματα"
+  },
+  {
+   "n": "06",
+   "date": "2026-12-23",
+   "time": "12:23",
+   "title": "Επικόλληση μόνο τιμών",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/06-paste-values.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/06-paste-values.mp4",
+   "thumb_offset": 9020,
+   "caption": "Θες να κρατήσεις μόνο τα νούμερα, χωρίς τους τύπους;\n\n⌨️ Alt → H → V → V\n✅ Οι τύποι γίνονται σταθερές τιμές, έτοιμες για αποστολή.\n\n📌 Αποθήκευσέ το για αργότερα!\n\nEN: Copy, then Alt → H → V → V pastes the values only, without the formulas.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #pastevalues #επικόλληση"
+  },
+  {
+   "n": "07",
+   "date": "2026-12-24",
+   "time": "12:23",
+   "title": "Μορφή ποσοστού",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/07-percent.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/07-percent.mp4",
+   "thumb_offset": 9040,
+   "caption": "Βλέπεις μηδέν κόμμα είκοσι τέσσερα αντί για είκοσι τέσσερα τοις εκατό;\n\n⌨️ Ctrl + Shift + 5\n✅ Οι αριθμοί γίνονται ποσοστά σε μια στιγμή.\n\n📌 Αποθήκευσέ το!\n\nEN: Ctrl + Shift + 5 turns decimals into percentages.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #percent #ποσοστά"
+  },
+  {
+   "n": "08",
+   "date": "2026-12-25",
+   "time": "12:23",
+   "title": "Flash Fill",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/08-flash-fill.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/08-flash-fill.mp4",
+   "thumb_offset": 7239,
+   "caption": "Θες τα μικρά ονόματα χωρίς τα επίθετα;\n\n⌨️ Ctrl + E\n✅ Το Excel καταλαβαίνει το μοτίβο και συμπληρώνει όλη τη στήλη.\n\n📌 Γράψε «ΝΑΙ» αν σου έσωσε χρόνο!\n\nEN: Type the first example, press Ctrl + E and Flash Fill completes the column.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #flashfill"
+  },
+  {
+   "n": "09",
+   "date": "2026-12-26",
+   "time": "12:23",
+   "title": "Απόκρυψη πλέγματος",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/09-hide-gridlines.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/09-hide-gridlines.mp4",
+   "thumb_offset": 6860,
+   "caption": "Θες το report σου να δείχνει πιο επαγγελματικό;\n\n⌨️ Alt → W → V → G\n✅ Οι γκρι γραμμές του πλέγματος εξαφανίζονται και μένει μια καθαρή αναφορά.\n\n📌 Γράψε «ΝΑΙ» αν δεν το ήξερες!\n\nEN: Alt → W → V → G hides the gridlines for a clean, report-like sheet.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #gridlines"
+  },
+  {
+   "n": "10",
+   "date": "2026-12-27",
+   "time": "12:23",
+   "title": "Ταξινόμηση από το Α",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/10-sort-a-z.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/10-sort-a-z.mp4",
+   "thumb_offset": 8140,
+   "caption": "Ψάχνεις πελάτη σε μια ανακατεμένη λίστα;\n\n⌨️ Alt → A → S → A\n✅ Η λίστα μπαίνει σε αλφαβητική σειρά και κάθε γραμμή μένει ολόκληρη.\n\n📌 Ακολούθησε για περισσότερα shortcuts!\n\nEN: Alt → A → S → A sorts A to Z and keeps every row together.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #sort #ταξινόμηση"
+  },
+  {
+   "n": "11",
+   "date": "2026-12-28",
+   "time": "12:23",
+   "title": "Μορφοποίηση ως πίνακας",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/11-format-as-table.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/11-format-as-table.mp4",
+   "thumb_offset": 7660,
+   "caption": "Θες έτοιμο πίνακα με χρώματα και φίλτρα;\n\n⌨️ Ctrl + T → Enter\n✅ Τα δεδομένα γίνονται πίνακας με εναλλασσόμενες γραμμές.\n\n📌 Ακολούθησε για περισσότερα!\n\nEN: Ctrl + T and Enter: your range becomes a formatted table with filters.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #tables"
+  },
+  {
+   "n": "12",
+   "date": "2026-12-29",
+   "time": "12:23",
+   "title": "Αντιγραφή τύπου προς τα κάτω",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/12-fill-down.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/12-fill-down.mp4",
+   "thumb_offset": 8039,
+   "caption": "Σέρνεις τον τύπο προς τα κάτω με το ποντίκι;\n\n⌨️ Ctrl + D\n✅ Ο τύπος αντιγράφεται σε όλα τα κελιά.\n\n📌 Αποθήκευσέ το για αργότερα!\n\nEN: Select from the formula down and press Ctrl + D to fill it down.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #filldown"
+  },
+  {
+   "n": "13",
+   "date": "2026-12-30",
+   "time": "12:23",
+   "title": "Συγχώνευση και κέντρο",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/13-merge-center.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/13-merge-center.mp4",
+   "thumb_offset": 8580,
+   "caption": "Ο τίτλος του πίνακα κάθεται στην άκρη;\n\n⌨️ Alt → H → M → C\n✅ Τα κελιά ενώνονται και ο τίτλος μπαίνει στο κέντρο.\n\n📌 Στείλ' το σε κάποιον που φτιάχνει reports!\n\nEN: Alt → H → M → C merges the selected cells and centres the title.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #merge"
+  },
+  {
+   "n": "14",
+   "date": "2026-12-31",
+   "time": "12:23",
+   "title": "Νέα γραμμή στο ίδιο κελί",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/14-alt-enter.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/14-alt-enter.mp4",
+   "thumb_offset": 6760,
+   "caption": "Θες δεύτερη γραμμή μέσα στο ίδιο κελί;\n\n⌨️ Alt + Enter\n✅ Το κείμενο αλλάζει γραμμή, χωρίς να φύγεις από το κελί.\n\n📌 Στείλ' το σε έναν συνάδελφο!\n\nEN: While typing in a cell, Alt + Enter starts a new line inside the same cell.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #altenter"
+  },
+  {
+   "n": "15",
+   "date": "2027-01-01",
+   "time": "12:23",
+   "title": "Διαγραφή διπλοτύπων",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/15-remove-duplicates.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/15-remove-duplicates.mp4",
+   "thumb_offset": 8940,
+   "caption": "Η λίστα σου έχει τους ίδιους πελάτες δύο φορές;\n\n⌨️ Alt → A → M → Enter\n✅ Οι διπλές γραμμές σβήνονται και μένουν μόνο οι μοναδικές.\n\n📌 Αποθήκευσέ το για την επόμενη λίστα!\n\nEN: Alt → A → M and Enter removes duplicate rows.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #removeduplicates #διπλότυπα"
+  },
+  {
+   "n": "16",
+   "date": "2027-01-02",
+   "time": "12:23",
+   "title": "Διαχωριστικό χιλιάδων",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/16-comma-style.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/16-comma-style.mp4",
+   "thumb_offset": 6940,
+   "caption": "Δυσκολεύεσαι να διαβάσεις μεγάλα ποσά;\n\n⌨️ Alt → H → K\n✅ Μπαίνει διαχωριστικό χιλιάδων και δύο δεκαδικά.\n\n📌 Στείλ' το στο λογιστήριο!\n\nEN: Alt → H → K adds thousands separators and two decimals.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #numberformat"
+  },
+  {
+   "n": "17",
+   "date": "2027-01-03",
+   "time": "12:23",
+   "title": "Εμφάνιση τύπων",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/17-show-formulas.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/17-show-formulas.mp4",
+   "thumb_offset": 7880,
+   "caption": "Θες να δεις όλους τους τύπους του φύλλου μαζί;\n\n⌨️ Ctrl + `\n✅ Κάθε κελί δείχνει τον τύπο του.\n💡 Ξαναπάτα το για να γυρίσεις πίσω.\n💡 Το πλήκτρο ` είναι κάτω από το Esc, αριστερά από το 1.\n\n📌 Αποθήκευσέ το!\n\nEN: Ctrl + ` (the key under Esc) shows every formula; press it again to go back.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #formulas #τύποι"
+  },
+  {
+   "n": "18",
+   "date": "2027-01-04",
+   "time": "12:23",
+   "title": "Καθαρισμός μορφοποίησης",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/18-clear-formats.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/18-clear-formats.mp4",
+   "thumb_offset": 7460,
+   "caption": "Πήρες αρχείο με χρώματα παντού;\n\n⌨️ Alt → H → E → F\n✅ Φεύγει όλη η μορφοποίηση, αλλά τα δεδομένα μένουν.\n\n📌 Αποθήκευσέ το για το επόμενο χάος!\n\nEN: Alt → H → E → F clears all formatting and keeps your data.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #clearformats"
+  },
+  {
+   "n": "19",
+   "date": "2027-01-05",
+   "time": "12:23",
+   "title": "Γράφημα σε ένα δευτερόλεπτο",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/19-instant-chart.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/19-instant-chart.mp4",
+   "thumb_offset": 7399,
+   "caption": "Χρειάζεσαι γράφημα για τη σύσκεψη, τώρα;\n\n⌨️ Alt + F1\n✅ Το Excel φτιάχνει αμέσως γράφημα δίπλα στον πίνακα.\n\n📌 Αποθήκευσέ το για την επόμενη σύσκεψη!\n\nEN: Alt + F1 creates a chart from the selected data instantly.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #charts #γραφήματα"
+  },
+  {
+   "n": "20",
+   "date": "2027-01-06",
+   "time": "12:23",
+   "title": "Εισαγωγή γραμμής",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/20-insert-row.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/20-insert-row.mp4",
+   "thumb_offset": 8100,
+   "caption": "Ξέχασες μια εγγραφή στη μέση του πίνακα;\n\n⌨️ Alt → H → I → R\n✅ Μπαίνει μια κενή γραμμή ακριβώς από πάνω.\n\n📌 Στείλ' το σε έναν συνάδελφο!\n\nEN: Alt → H → I → R inserts a row above the active cell.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #insertrow"
+  },
+  {
+   "n": "21",
+   "date": "2027-01-07",
+   "time": "12:23",
+   "title": "Στοίχιση στο κέντρο",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/21-center.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/21-center.mp4",
+   "thumb_offset": 8140,
+   "caption": "Οι επικεφαλίδες κάθονται στραβά πάνω από τα νούμερα;\n\n⌨️ Alt → H → A → C\n✅ Μπαίνουν όλες στο κέντρο της στήλης, με μια κίνηση.\n\n📌 Ακολούθησε για περισσότερα tips!\n\nEN: Alt → H → A → C centres the selected cells.\n\nℹ️ Excel για Windows με αγγλικό μενού. Πάτα τα πλήκτρα ένα-ένα, όχι μαζί.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #alignment"
+  },
+  {
+   "n": "22",
+   "date": "2027-01-08",
+   "time": "12:23",
+   "title": "Επόμενο φύλλο",
+   "video_url": "https://raw.githubusercontent.com/athinogeniss-blip/excel-reels-media/main/reels/22-next-sheet.mp4",
+   "video_url_alt": "https://cdn.jsdelivr.net/gh/athinogeniss-blip/excel-reels-media@b5a6f980e1934333606449c98c3ae453c4114208/reels/22-next-sheet.mp4",
+   "thumb_offset": 4920,
+   "caption": "Αλλάζεις φύλλα με το ποντίκι;\n\n⌨️ Ctrl + Page Down\n✅ Πας αμέσως στο επόμενο φύλλο.\n💡 Με Ctrl, Page Up γυρίζεις πίσω.\n\n📌 Στείλ' το σε έναν συνάδελφο!\n\nEN: Ctrl + Page Down goes to the next sheet, Ctrl + Page Up to the previous one.\n\nℹ️ Excel για Windows. Το «+» σημαίνει μαζί, το «→» σημαίνει μετά.\n🎙️ Φωνή: ElevenLabs\n\n#excel #exceltips #excelshortcuts #λογιστική #productivity #worksheets"
+  }
+ ]
+}
